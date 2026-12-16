@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trusted Contacts</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <b>🚨 Silent SOS</b>
+  <div><a href="index.html">Home</a> <a href="contacts.html">Contacts</a> <a href="dashboard.html">Dashboard</a> <a href="safety.html">Safety Tips</a></div>
+</nav>
+<div class="container">
+  <div class="card">
+    <h2>Add Trusted Contact</h2>
+    <input id="cName" placeholder="Name - Ex: Amma">
+    <input id="cPhone" placeholder="Phone - Ex: 9876543210">
+    <select id="cRelation">
+      <option>Mother</option><option>Father</option><option>Friend</option><option>Sibling</option><option>Other</option>
+    </select>
+    <button onclick="addContact()">Save Contact</button>
+  </div>
+  <div class="card">
+    <h3>Your Trusted Contacts</h3>
+    <div id="contactList"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

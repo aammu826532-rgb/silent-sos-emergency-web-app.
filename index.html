@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silent SOS - Emergency Web App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <b>🚨 Silent SOS</b>
+  <div><a href="index.html">Home</a> <a href="contacts.html">Contacts</a> <a href="dashboard.html">Dashboard</a> <a href="safety.html">Safety Tips</a></div>
+</nav>
+<div class="container center">
+  <h1>Are You In Danger?</h1>
+  <p>Press SOS silently. No sound. No call. Your location will be sent to trusted contacts.</p>
+  <button id="sosBtn" class="sos-btn">SOS<br><span>Tap For Help</span></button>
+  <p id="statusText" class="status">Status: Safe 🟢</p>
+  <div class="card">
+    <h3>📍 Your Live Location</h3>
+    <p id="locationText">Click "Get Location" to fetch GPS</p>
+    <button onclick="getLocation()">Get My Location</button>
+    <a id="mapLink" href="#" target="_blank"><button>View on Google Map</button></a>
+  </div>
+  <div class="card">
+    <h3>⚡ Quick Actions</h3>
+    <button onclick="fakeCall()">Simulate Incoming Call</button>
+    <button onclick="shareWhatsApp()">Share Alert on WhatsApp</button>
+    <button onclick="markSafe()">I Am Safe Now</button>
+  </div>
+  <p class="note">Demo Project for Unified Mentor | In real emergency dial 112</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

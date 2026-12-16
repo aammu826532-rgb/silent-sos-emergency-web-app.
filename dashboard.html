@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <b>🚨 Silent SOS</b>
+  <div><a href="index.html">Home</a> <a href="contacts.html">Contacts</a> <a href="dashboard.html">Dashboard</a> <a href="safety.html">Safety Tips</a></div>
+</nav>
+<div class="container">
+  <div class="card">
+    <h2>🚨 Alert Dashboard</h2>
+    <p>Total Alerts: <b id="totalAlerts">0</b> | Active: <b id="activeAlerts">0</b></p>
+    <table>
+      <tr><th>Time</th><th>Location</th><th>Contacts</th><th>Status</th></tr>
+      <tbody id="alertTable"></tbody>
+    </table>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
